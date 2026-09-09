@@ -42,7 +42,7 @@ By default the helper calls Base's public RPC. That endpoint is rate-limited and
 ## Choose the layer
 
 - **Public receipt inspection:** use this starter or the [free browser receipt inspector](https://xorvio.com/tools/verify-base-usdc-payment).
-- **Verified one-product fulfillment:** use the [Xorvio Direct kit](https://xorvio.com/#inside-the-kit) when you need authenticated buyer intent, replay protection, an order ledger, and bounded delivery around that receipt check.
+- **Verified one-product fulfillment:** preview the [Xorvio Direct checkout](https://xorvio.com/#checkout) at 29 USDC when you need authenticated buyer intent, replay protection, an order ledger, and bounded delivery around that receipt check.
 
 The starter intentionally stops before order state and fulfillment; a successful public receipt lookup is not itself proof of a current order.
 
@@ -50,7 +50,7 @@ The starter intentionally stops before order state and fulfillment; a successful
 
 A public receipt does not prove which current order it belongs to. Production fulfillment still needs authenticated buyer intent, an expected payer/recipient/amount and time window, a confirmation policy, replay protection, an order ledger, and bounded delivery.
 
-Those application layers are outside this starter. The [Xorvio Direct kit](https://xorvio.com/#inside-the-kit) packages them for one Cloudflare Worker and D1 storefront.
+Those application layers are outside this starter. The [Xorvio Direct checkout preview](https://xorvio.com/#checkout) packages them for one Cloudflare Worker and D1 storefront.
 
 ## Primary references
 
